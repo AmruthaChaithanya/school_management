@@ -1,0 +1,95 @@
+:root {
+  --primary: #006D6F;
+  --secondary: #F4A261;
+  --accent: #E9F5F5;
+  --background: #F3F6F6;
+  --text: #1F2933;
+}
+
+.students-page { background: var(--background); padding: 12px; border-radius: 8px; }
+.students-page { display:flex; flex-direction:column; height:100%; }
+.students-page .page-header h2 { color: var(--text); margin: 0 }
+.students-page .page-header .btn.primary { background: var(--primary); border-color: var(--primary); }
+
+.table-container { flex:1; overflow:auto; display:flex; flex-direction:column; }
+.student-table { width: 100%; border-collapse: collapse; background: white; box-shadow: 0 1px 4px rgba(0,0,0,0.04); border-radius: 8px; overflow: hidden; flex:1 }
+.student-table thead { background: linear-gradient(90deg, var(--accent), #ffffff); color: var(--text); }
+.student-table th, .student-table td { padding: 12px 14px; border-bottom: 1px solid #f3f3f3; }
+.student-table tbody tr:hover { background: rgba(0,0,0,0.02); }
+
+.student-table .actions button { margin-right: 8px; padding:6px 8px; border-radius:6px; border:1px solid rgba(0,0,0,0.06); background:transparent; color:var(--text); }
+.student-table .actions .edit { background: var(--secondary); color: var(--text); border: none }
+.student-table .actions .delete { background: #fff1f0; color: #9b1c1c; border: 1px solid #f5c2c2 }
+
+/* Modal overrides */
+.modal { box-shadow: 0 8px 30px rgba(3,15,15,0.08); }
+.modal .btn.primary { background: var(--primary); }
+
+/* Responsive modal improvements */
+.modal-overlay {
+  position: fixed;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  background: rgba(0,0,0,0.35);
+  z-index: 60;
+  -webkit-overflow-scrolling: touch;
+}
+.modal {
+  width: min(720px, 96%);
+  max-width: 720px;
+  max-height: 90vh;
+  overflow: auto;
+  background: #fff;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 12px 40px rgba(3,15,15,0.12);
+  transition: transform .12s ease, opacity .12s ease;
+}
+.modal:focus { outline: none }
+.modal form { display:flex; flex-direction:column; gap:12px }
+.modal input, .modal select, .modal textarea { width:100%; box-sizing:border-box }
+.modal .modal-actions { display:flex; gap:8px; justify-content:flex-end; margin-top:8px; flex-wrap:wrap }
+
+/* Make action buttons stack on small screens and keep modal content scrollable */
+@media (max-width: 520px) {
+  .modal { width: calc(100% - 32px); padding: 16px; border-radius:10px }
+  .modal .modal-actions { flex-direction: column-reverse; align-items: stretch }
+  .modal .modal-actions .btn { width: 100% }
+}
+
+
+/* General buttons */
+.btn {
+  display:inline-flex;
+  align-items:center;
+  gap:8px;
+  padding:8px 12px;
+  border-radius:8px;
+  border:1px solid rgba(31,41,51,0.06);
+  background:transparent;
+  color:var(--text);
+  cursor:pointer;
+  transition:transform .12s ease, box-shadow .12s ease, background .12s ease;
+}
+.btn:hover { transform: translateY(-2px); box-shadow: 0 6px 18px rgba(3,15,15,0.06); }
+.btn:focus { outline:2px solid rgba(0,0,0,0.06); }
+.btn.primary { background: var(--primary); color: white; border: none }
+
+/* Action buttons in class cards */
+.class-card .actions button,
+.class-header .actions button { margin-left:8px; padding:6px 10px; border-radius:6px }
+.class-card .actions .edit { background: var(--secondary); border: none; color: var(--text) }
+.class-card .actions .delete { background: #fff1f0; color:#9b1c1c; border:1px solid #f5c2c2 }
+
+/* Announcement card/header styling */
+.class-card { background: #ffffff; border-radius:8px; padding:14px; margin-bottom:12px; box-shadow: 0 1px 6px rgba(3,15,15,0.04); }
+.class-header { display:flex; align-items:center; justify-content:space-between; gap:12px; margin-bottom:8px }
+.class-header h3 { margin:0; font-size:16px; color:var(--text) }
+.class-header .actions { display:flex; gap:8px }
+.announcement-body { margin:0; color:rgba(31,41,51,0.85); line-height:1.45 }
+
+
+

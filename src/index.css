@@ -1,0 +1,71 @@
+:root {
+	--primary: #006D6F;
+	--secondary: #F4A261;
+	--accent: #E9F5F5;
+	--background: #F3F6F6;
+	--text: #1F2933;
+}
+
+* { 
+	box-sizing: border-box; 
+	overflow-x: hidden;
+}
+
+h1,h2,h3,h4,h5,h6{
+	overflow:hidden
+}
+
+html,body,#root { height: 100%; }
+body {
+	margin: 0;
+	font-family: Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+	background: var(--background);
+	color: var(--text);
+}
+
+.flex { display:flex; min-height:100vh; }
+.sidebar { width: 260px; background: var(--primary); color: white; padding: 20px; position:fixed; top:0; left:0; height:100vh; overflow:auto; box-shadow: 2px 0 8px rgba(0,0,0,0.06); }
+.sidebar-title { margin: 0 0 16px 0; font-size: 20px; font-weight:700; }
+.sidebar-nav { display:flex; flex-direction:column; gap:8px; }
+.nav-link { color: rgba(255,255,255,0.95); text-decoration:none; padding:8px 10px; border-radius:6px; }
+.nav-link:hover { background: rgba(255,255,255,0.06); }
+.nav-link.active { background: var(--secondary); color: var(--text); font-weight:700; }
+
+.content { flex:1; padding:28px; margin-left:260px; min-height:100vh }
+
+@media (max-width: 880px) {
+	.sidebar { position:relative; width:100%; height:auto; box-shadow:none }
+	.content { margin-left:0; padding:16px }
+}
+.page-header { display:flex; justify-content:space-between; align-items:center; margin-bottom:18px }
+
+/* Buttons */
+.btn { background: transparent; border:1px solid rgba(31,41,51,0.08); padding:8px 12px; border-radius:6px; cursor:pointer }
+.btn.primary { background: var(--primary); color: white; border: none }
+
+/* Students table */
+.student-table { width:100%; border-collapse: collapse; background: white; border-radius:8px; overflow:hidden }
+.student-table th, .student-table td { padding:12px 14px; border-bottom:1px solid #f0f0f0; text-align:left }
+.student-table thead { background: var(--accent); }
+
+/* Modal */
+.modal-overlay { position:fixed; inset:0; background:rgba(0,0,0,0.35); display:flex; align-items:center; justify-content:center }
+.modal { background:white; padding:18px; border-radius:8px; width:420px; max-width:calc(100% - 32px) }
+.modal form { display:flex; flex-direction:column; gap:10px }
+.modal input, .modal select { padding:8px 10px; border:1px solid #e6e6e6; border-radius:6px }
+.modal-actions { display:flex; justify-content:flex-end; gap:8px; margin-top:8px }
+
+/* Small helpers */
+.students-page h2 { margin:0 0 8px 0 }
+
+/* Navbar overrides using root color variables */
+.app-navbar { background: var(--primary) !important; }
+.app-navbar .navbar-brand, .app-navbar .nav-link { color: white !important; }
+.app-navbar .nav-link { color: rgba(255,255,255,0.95) !important; }
+.app-navbar .nav-link:hover { background: rgba(255,255,255,0.06); color: white !important; }
+.app-navbar .navbar-toggler { border-color: rgba(255,255,255,0.18); }
+.app-navbar .btn-outline-light { color: white; border-color: rgba(255,255,255,0.85); }
+.app-navbar .btn-outline-light:hover { background: rgba(255,255,255,0.06); }
+.app-navbar .btn-outline-danger { color: var(--secondary); border-color: var(--secondary); }
+.app-navbar .btn-outline-danger:hover { background: var(--secondary); color: var(--text); border-color: var(--secondary); }
+
