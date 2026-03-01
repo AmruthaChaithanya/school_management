@@ -1,149 +1,81 @@
-// import { BrowserRouter, Routes, Route } from "react-router-dom";
-// import Students from "./Components/Admin/Students";
-// import Teachers from "./Components/Admin/Teachers";
-// import ClassOverview from "./Components/Admin/Classes";
-// import Timetable from "./Components/Admin/Timetable";
-// import Attendance from "./Components/Admin/Attendance";
-// import Exams from "./Components/Admin/Result";
-// import Announcements from "./Components/Admin/Announcement";
-// import Sidebar from "./Components/Admin/Sidebar";
-// import Login from "./Components/Login";
-// import TeacherDashboard from "./Components/Teacher/Dashboard";
-// import TeacherStudents from "./Components/Teacher/Studentslist";
-// import TeacherAttendance from "./Components/Teacher/Attendance";
-// import TeacherResults from "./Components/Teacher/Exam";
-// import TeacherHomework from "./Components/Teacher/Homework";
-// import TeacherTimetable from "./Components/Teacher/Attendance";
-// import StudentDashboard from "./Components/Student/Dashboard";
-// import NavBar from "./component/NavBar";
-// import FooteR from "./component/Footer";
-
-
-
-// export default function App() {
-// return (
-// <BrowserRouter>
-// <NavBar/>
-// <div className="flex">
-// <Sidebar/>
-// <div className="content">
-// <Routes>
-// <Route path="/" element={<Login/>} />
-// <Route path="/students" element={<Students/>} />
-// <Route path="/teachers" element={<Teachers/>} />
-// <Route path="/classes" element={<ClassOverview/>} />
-// <Route path="/timetable" element={<Timetable/>} />
-// <Route path="/attendance" element={<Attendance/>} />
-// <Route path="/exams" element={<Exams/>} />
-// <Route path="/announcements" element={<Announcements/>} />
-// </Routes>
-// </div>
-// </div>
-// <FooteR/>
-// </BrowserRouter>
-// );
-// }
-
-
-
-
-
-
-//======================================================
-//teacher
-//======================================================
-
-
-// export default function App() {
-//   return (
-//     <BrowserRouter>
-//     <NavBar/>
-//       <Routes>
-
-//         {/* Default redirect */}
-//         <Route path="/" element={<Login/>} />
-
-//         {/* TEACHER LAYOUT */}
-//         {/* <Route path="/teacher" element={<TeacherLayout />}> */}
-//           <Route path="/teacher/:teacherId" element={<TeacherDashboard />} />
-//           <Route path="/student/:studentId" element={<StudentDashboard />} />
-//           <Route path="students" element={<TeacherStudents />} />
-//           <Route path="attendance" element={<TeacherAttendance/>} />
-//           <Route path="results" element={<TeacherResults/>} />
-//           <Route path="homework" element={<TeacherHomework/>} />
-//           <Route path="timetable" element={<TeacherTimetable/>} />
-
-//       </Routes>
-//     </BrowserRouter>
-//   );
-// }
-
-
-
-
-
-
-
-
-import { BrowserRouter, Routes, Route } from "react-router-dom";
-import Login from "./Components/Login";
+import { BrowserRouter, Routes, Route, useLocation } from "react-router-dom";
+import Login from "./pages/Login";
 import NavBar from "./component/NavBar";
 import FooteR from "./component/Footer";
-import Sidebar from "./Components/Admin/Sidebar";
+import Register from "./pages/Register";
+
 
 // Admin
-import Students from "./Components/Admin/Students";
-import Teachers from "./Components/Admin/Teachers";
-import ClassOverview from "./Components/Admin/Classes";
-import Timetable from "./Components/Admin/Timetable";
-import Attendance from "./Components/Admin/Attendance";
-import Exams from "./Components/Admin/Result";
-import Announcements from "./Components/Admin/Announcement";
+import AdminLayout from "./pages/Admin/AdminLayout";
+import Students from "./pages/Admin/Students";
+import Teachers from "./pages/Admin/Teachers";
+import ClassOverview from "./pages/Admin/Classes";
+import Timetable from "./pages/Admin/Timetable";
+import Attendance from "./pages/Admin/Attendance";
+import Exams from "./pages/Admin/Result";
+import Announcements from "./pages/Admin/Announcement";
+import StudentForm from "./pages/Admin/StudentForm";
+import TeacherForm from "./pages/Admin/TeacherForm";
+import ClassForm from "./pages/Admin/ClassForm";
+import TimetableForm from "./pages/Admin/TimetableForm";
+import AnnouncementForm from "./pages/Admin/AnnouncementForm";
 
 // Teacher
-import TeacherDashboard from "./Components/Teacher/Dashboard";
-import TeacherStudents from "./Components/Teacher/Studentslist";
-import TeacherAttendance from "./Components/Teacher/Attendance";
-import TeacherResults from "./Components/Teacher/Exam";
-import TeacherHomework from "./Components/Teacher/Homework";
-import TeacherTimetable from "./Components/Teacher/Timetable";
+import TeacherDashboard from "./pages/Teacher/Dashboard";
+import TeacherStudents from "./pages/Teacher/Studentslist";
+import TeacherAttendance from "./pages/Teacher/Attendance";
+import TeacherResults from "./pages/Teacher/Exam";
+import TeacherHomework from "./pages/Teacher/Homework";
+import TeacherTimetable from "./pages/Teacher/Timetable";
 
 // Student
-import StudentDashboard from "./Components/Student/Dashboard";
+import StudentDashboard from "./pages/Student/Dashboard";
 
 // Auth
-import ProtectedRoute from "./Components/ProtectedRoute";
+import ProtectedRoute from "./pages/ProtectedRoute";
 
-export default function App() {
+function Layout() {
+  const location = useLocation();
+  const isLoginPage = location.pathname === "/";
+
   return (
-    <BrowserRouter>
-      <NavBar />
+    <>
+      {!isLoginPage && <NavBar />}
 
       <Routes>
         {/* LOGIN */}
         <Route path="/" element={<Login />} />
+        <Route path="/register" element={<Register/>} />
+
 
         {/* ================= ADMIN ================= */}
         <Route
           path="/admin"
           element={
             <ProtectedRoute role="admin">
-              <div className="flex">
-                <Sidebar />
-                <div className="content">
-                  <Students />
-                </div>
-              </div>
+              <AdminLayout />
             </ProtectedRoute>
           }
-        />
-
-        <Route path="/teachers" element={<ProtectedRoute role="admin"><Teachers /></ProtectedRoute>} />
-        <Route path="/classes" element={<ProtectedRoute role="admin"><ClassOverview /></ProtectedRoute>} />
-        <Route path="/timetable" element={<ProtectedRoute role="admin"><Timetable /></ProtectedRoute>} />
-        <Route path="/attendance" element={<ProtectedRoute role="admin"><Attendance /></ProtectedRoute>} />
-        <Route path="/exams" element={<ProtectedRoute role="admin"><Exams /></ProtectedRoute>} />
-        <Route path="/announcements" element={<ProtectedRoute role="admin"><Announcements /></ProtectedRoute>} />
+        >
+          <Route index element={<Students />} />
+          <Route path="students" element={<Students />} />
+          <Route path="students/new" element={<StudentForm />} />
+          <Route path="students/:id/edit" element={<StudentForm />} />
+          <Route path="teachers" element={<Teachers />} />
+          <Route path="teachers/new" element={<TeacherForm />} />
+          <Route path="teachers/:id/edit" element={<TeacherForm />} />
+          <Route path="classes" element={<ClassOverview />} />
+          <Route path="classes/new" element={<ClassForm />} />
+          <Route path="classes/:id/edit" element={<ClassForm />} />
+          <Route path="timetable" element={<Timetable />} />
+          <Route path="timetable/new" element={<TimetableForm />} />
+          <Route path="timetable/:id/edit" element={<TimetableForm />} />
+          <Route path="attendance" element={<Attendance />} />
+          <Route path="exams" element={<Exams />} />
+          <Route path="announcements" element={<Announcements/>} />
+          <Route path="announcements/new" element={<AnnouncementForm />} />
+          <Route path="announcements/:id/edit" element={<AnnouncementForm />} />
+        </Route>
 
         {/* ================= TEACHER ================= */}
         <Route
@@ -171,7 +103,15 @@ export default function App() {
         />
       </Routes>
 
-      <FooteR />
+      {!isLoginPage && <FooteR />}
+    </>
+  );
+}
+
+export default function App() {
+  return (
+    <BrowserRouter>
+      <Layout />
     </BrowserRouter>
   );
 }

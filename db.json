@@ -1,12 +1,12 @@
 {
   "students": [
     {
-      "id": 1,
       "name": "Aromal",
       "registerNum": 1001,
       "parent": "Suresh",
-      "age": 14,
-      "classId": 1
+      "age": 15,
+      "classId": 1,
+      "id": 1
     },
     {
       "id": 2,
@@ -71,16 +71,18 @@
       "classId": 4
     },
     {
-      "id": 5,
       "name": "Biju",
+      "phone": 5555,
       "subject": "Computer",
-      "classId": 5
+      "classId": 5,
+      "id": 5
     },
     {
-      "id": 6,
       "name": "Arun",
+      "phoneNum": 444444,
       "subject": "Social",
-      "classId": 6
+      "classId": 6,
+      "id": 6
     },
     {
       "id": 7,
@@ -1149,15 +1151,39 @@
     },
     {
       "studentId": 4,
-      "date": "2025-12-18",
-      "status": "present",
-      "id": 2
-    },
-    {
-      "studentId": 4,
       "date": "2025-12-19",
       "status": "present",
       "id": 3
+    },
+    {
+      "studentId": 4,
+      "date": "2025-12-20",
+      "status": "absent",
+      "id": 4
+    },
+    {
+      "studentId": 4,
+      "date": "2025-12-25",
+      "status": "present",
+      "id": 5
+    },
+    {
+      "studentId": 4,
+      "date": "2025-12-26",
+      "status": "present",
+      "id": 6
+    },
+    {
+      "studentId": 4,
+      "date": "2025-12-27",
+      "status": "present",
+      "id": 7
+    },
+    {
+      "studentId": 4,
+      "date": "2026-03-01",
+      "status": "present",
+      "id": 8
     }
   ],
   "results": [
@@ -1167,29 +1193,32 @@
       "exam": "Term1",
       "marks": {
         "Math": 85,
-        "English": 78
+        "English": 78,
+        "Chemistry": 88
       }
     },
     {
-      "studentId": 1,
+      "studentId": 2,
       "exam": "Term1",
       "marks": {
         "Math": 80,
-        "English": 75
+        "English": 75,
+        "Chemistry": 95
       },
       "id": 2
     },
     {
-      "studentId": 1,
+      "studentId": 3,
       "exam": "Term1",
       "marks": {
         "Math": 80,
-        "English": 75
+        "English": 75,
+        "Chemistry": 77
       },
       "id": 3
     },
     {
-      "studentId": 3,
+      "studentId": 4,
       "exam": "Term1",
       "marks": {
         "Math": 80,
@@ -1198,31 +1227,22 @@
       "id": 4
     },
     {
-      "studentId": 4,
-      "exam": "Term1",
+      "studentId": 5,
+      "exam": "Term2",
       "marks": {
         "Math": 80,
-        "English": 75
+        "English": 75,
+        "Chemistry": 95
       },
       "id": 5
     },
     {
-      "studentId": 4,
+      "studentId": 5,
       "exam": "Term1",
       "marks": {
-        "Math": 80,
-        "English": 75
+        "Chemistry": 56
       },
       "id": 6
-    },
-    {
-      "studentId": 4,
-      "exam": "Term1",
-      "marks": {
-        "Math": 80,
-        "English": 75
-      },
-      "id": 7
     }
   ],
   "announcements": [
@@ -1237,6 +1257,38 @@
       "body": "The half-yearly exams will be starting on 21st December. Prepare well for the exams.",
       "date": "2025-12-01",
       "id": 2
+    },
+    {
+      "title": "hello",
+      "body": "hhhhhhhhhhhhhhhhhhhhhhhhh",
+      "date": "2025-12-25",
+      "id": 3
+    }
+  ],
+  "homeworks": [
+    {
+      "id": 1,
+      "classId": 1,
+      "content": "Solve Maths Chapter 5 exercises",
+      "date": "2025-12-19"
+    },
+    {
+      "classId": 3,
+      "content": "hhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhh",
+      "date": "2025-12-20",
+      "id": 2
+    },
+    {
+      "classId": 3,
+      "content": "yyyyyyyyyyy",
+      "date": "2025-12-26",
+      "id": 3
+    },
+    {
+      "classId": 3,
+      "content": "hhhhhhhh",
+      "date": "2025-12-27",
+      "id": 4
     }
   ],
   "users": [
@@ -1245,6 +1297,30 @@
       "username": "admin",
       "role": "admin",
       "password": "admin123"
+    },
+    {
+      "username": "SNEHA",
+      "password": "SNEHA@123",
+      "role": "admin",
+      "id": 2
+    },
+    {
+      "username": "amruthachaithanya",
+      "password": "123456",
+      "role": "admin",
+      "id": 3
+    },
+    {
+      "username": "amrutha",
+      "password": "amrutha@12",
+      "role": "admin",
+      "id": 4
+    },
+    {
+      "username": "admin1",
+      "password": "admin@12",
+      "role": "admin",
+      "id": 5
     }
   ]
 }
