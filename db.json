@@ -1,0 +1,1326 @@
+{
+  "students": [
+    {
+      "name": "Aromal",
+      "registerNum": 1001,
+      "parent": "Suresh",
+      "age": 15,
+      "classId": 1,
+      "id": 1
+    },
+    {
+      "id": 2,
+      "name": "Anand",
+      "registerNum": 1002,
+      "parent": "Pradeepan",
+      "age": 15,
+      "classId": 1
+    },
+    {
+      "name": "Archana",
+      "registerNum": 1003,
+      "parent": "Shaji",
+      "age": 14,
+      "classId": 1,
+      "id": 3
+    },
+    {
+      "name": "Amrutha",
+      "registerNum": 1004,
+      "parent": "Babith",
+      "age": 15,
+      "classId": 3,
+      "id": 4
+    },
+    {
+      "name": "Anika",
+      "registerNum": 1005,
+      "parent": "Babith",
+      "age": 13,
+      "classId": 1,
+      "id": 5
+    }
+  ],
+  "teachers": [
+    {
+      "id": 1,
+      "name": "Mr. Thompson",
+      "phone": 999999999,
+      "subject": "Math",
+      "classId": 2
+    },
+    {
+      "id": 2,
+      "name": "Ms. Rivera",
+      "phone": 8888888888,
+      "subject": "English",
+      "classId": 1
+    },
+    {
+      "id": 3,
+      "name": "Sreeja",
+      "phone": 7777777777,
+      "subject": "Chemistry",
+      "classId": 3
+    },
+    {
+      "id": 4,
+      "name": "Preeja",
+      "phone": 6666666666,
+      "subject": "Physics",
+      "classId": 4
+    },
+    {
+      "name": "Biju",
+      "phone": 5555,
+      "subject": "Computer",
+      "classId": 5,
+      "id": 5
+    },
+    {
+      "name": "Arun",
+      "phoneNum": 444444,
+      "subject": "Social",
+      "classId": 6,
+      "id": 6
+    },
+    {
+      "id": 7,
+      "name": "Bindhu",
+      "subject": "Malayalam",
+      "classId": 7
+    },
+    {
+      "id": 8,
+      "name": "Ravi",
+      "subject": "Hindi",
+      "classId": 8
+    },
+    {
+      "id": 9,
+      "name": "Nasar",
+      "subject": "Biology",
+      "classId": 9
+    }
+  ],
+  "classes": [
+    {
+      "id": 1,
+      "name": "8-A"
+    },
+    {
+      "id": 2,
+      "name": "8-B"
+    },
+    {
+      "id": 3,
+      "name": "8-C"
+    },
+    {
+      "id": 4,
+      "name": "9-A"
+    },
+    {
+      "id": 5,
+      "name": "9-B"
+    },
+    {
+      "id": 6,
+      "name": "9-C"
+    },
+    {
+      "id": 7,
+      "name": "10-A"
+    },
+    {
+      "id": 8,
+      "name": "10-B"
+    },
+    {
+      "id": 9,
+      "name": "10-C"
+    }
+  ],
+  "timetables": [
+    {
+      "classId": 1,
+      "entries": [
+        {
+          "day": "Mon",
+          "period": [
+            {
+              "class": 1,
+              "subject": "Biology"
+            },
+            {
+              "class": 2,
+              "subject": "Chemistry"
+            },
+            {
+              "class": 3,
+              "subject": "Computer"
+            },
+            {
+              "class": 4,
+              "subject": "English"
+            }
+          ]
+        },
+        {
+          "day": "Tue",
+          "period": [
+            {
+              "class": 1,
+              "subject": "Maths"
+            },
+            {
+              "class": 2,
+              "subject": "Social"
+            },
+            {
+              "class": 3,
+              "subject": "Computer"
+            },
+            {
+              "class": 4,
+              "subject": "English"
+            }
+          ]
+        },
+        {
+          "day": "Wed",
+          "period": [
+            {
+              "class": 1,
+              "subject": "Biology"
+            },
+            {
+              "class": 2,
+              "subject": "Chemistry"
+            },
+            {
+              "class": 3,
+              "subject": "Computer"
+            },
+            {
+              "class": 4,
+              "subject": "English"
+            }
+          ]
+        },
+        {
+          "day": "Thurs",
+          "period": [
+            {
+              "class": 1,
+              "subject": "Biology"
+            },
+            {
+              "class": 2,
+              "subject": "Chemistry"
+            },
+            {
+              "class": 3,
+              "subject": "Computer"
+            },
+            {
+              "class": 4,
+              "subject": "English"
+            }
+          ]
+        },
+        {
+          "day": "Fri",
+          "period": [
+            {
+              "class": 1,
+              "subject": "Biology"
+            },
+            {
+              "class": 2,
+              "subject": "Chemistry"
+            },
+            {
+              "class": 3,
+              "subject": "Computer"
+            },
+            {
+              "class": 4,
+              "subject": "English"
+            }
+          ]
+        }
+      ],
+      "id": 1
+    },
+    {
+      "id": 2,
+      "classId": 2,
+      "entries": [
+        {
+          "day": "Mon",
+          "period": [
+            {
+              "class": 1,
+              "subject": "Biology"
+            },
+            {
+              "class": 2,
+              "subject": "Chemistry"
+            },
+            {
+              "class": 3,
+              "subject": "Computer"
+            },
+            {
+              "class": 4,
+              "subject": "English"
+            }
+          ]
+        },
+        {
+          "day": "Tue",
+          "period": [
+            {
+              "class": 1,
+              "subject": "Biology"
+            },
+            {
+              "class": 2,
+              "subject": "Chemistry"
+            },
+            {
+              "class": 3,
+              "subject": "Computer"
+            },
+            {
+              "class": 4,
+              "subject": "English"
+            }
+          ]
+        },
+        {
+          "day": "Wed",
+          "period": [
+            {
+              "class": 1,
+              "subject": "Biology"
+            },
+            {
+              "class": 2,
+              "subject": "Chemistry"
+            },
+            {
+              "class": 3,
+              "subject": "Computer"
+            },
+            {
+              "class": 4,
+              "subject": "English"
+            }
+          ]
+        },
+        {
+          "day": "Thurs",
+          "period": [
+            {
+              "class": 1,
+              "subject": "Biology"
+            },
+            {
+              "class": 2,
+              "subject": "Chemistry"
+            },
+            {
+              "class": 3,
+              "subject": "Computer"
+            },
+            {
+              "class": 4,
+              "subject": "English"
+            }
+          ]
+        },
+        {
+          "day": "Fri",
+          "period": [
+            {
+              "class": 1,
+              "subject": "Biology"
+            },
+            {
+              "class": 2,
+              "subject": "Chemistry"
+            },
+            {
+              "class": 3,
+              "subject": "Computer"
+            },
+            {
+              "class": 4,
+              "subject": "English"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "classId": 3,
+      "entries": [
+        {
+          "day": "Mon",
+          "period": [
+            {
+              "class": 1,
+              "subject": "Biology"
+            },
+            {
+              "class": 2,
+              "subject": "Chemistry"
+            },
+            {
+              "class": 3,
+              "subject": "Computer"
+            },
+            {
+              "class": 4,
+              "subject": "English"
+            }
+          ]
+        },
+        {
+          "day": "Tue",
+          "period": [
+            {
+              "class": 1,
+              "subject": "Biology"
+            },
+            {
+              "class": 2,
+              "subject": "Chemistry"
+            },
+            {
+              "class": 3,
+              "subject": "Computer"
+            },
+            {
+              "class": 4,
+              "subject": "English"
+            }
+          ]
+        },
+        {
+          "day": "Wed",
+          "period": [
+            {
+              "class": 1,
+              "subject": "Biology"
+            },
+            {
+              "class": 2,
+              "subject": "Chemistry"
+            },
+            {
+              "class": 3,
+              "subject": "Computer"
+            },
+            {
+              "class": 4,
+              "subject": "English"
+            }
+          ]
+        },
+        {
+          "day": "Thurs",
+          "period": [
+            {
+              "class": 1,
+              "subject": "Biology"
+            },
+            {
+              "class": 2,
+              "subject": "Chemistry"
+            },
+            {
+              "class": 3,
+              "subject": "Computer"
+            },
+            {
+              "class": 4,
+              "subject": "English"
+            }
+          ]
+        },
+        {
+          "day": "Fri",
+          "period": [
+            {
+              "class": 1,
+              "subject": "Biology"
+            },
+            {
+              "class": 2,
+              "subject": "Chemistry"
+            },
+            {
+              "class": 3,
+              "subject": "Computer"
+            },
+            {
+              "class": 4,
+              "subject": "English"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "classId": 4,
+      "entries": [
+        {
+          "day": "Mon",
+          "period": [
+            {
+              "class": 1,
+              "subject": "Biology"
+            },
+            {
+              "class": 2,
+              "subject": "Chemistry"
+            },
+            {
+              "class": 3,
+              "subject": "Computer"
+            },
+            {
+              "class": 4,
+              "subject": "English"
+            }
+          ]
+        },
+        {
+          "day": "Tue",
+          "period": [
+            {
+              "class": 1,
+              "subject": "Biology"
+            },
+            {
+              "class": 2,
+              "subject": "Chemistry"
+            },
+            {
+              "class": 3,
+              "subject": "Computer"
+            },
+            {
+              "class": 4,
+              "subject": "English"
+            }
+          ]
+        },
+        {
+          "day": "Wed",
+          "period": [
+            {
+              "class": 1,
+              "subject": "Biology"
+            },
+            {
+              "class": 2,
+              "subject": "Chemistry"
+            },
+            {
+              "class": 3,
+              "subject": "Computer"
+            },
+            {
+              "class": 4,
+              "subject": "English"
+            }
+          ]
+        },
+        {
+          "day": "Thurs",
+          "period": [
+            {
+              "class": 1,
+              "subject": "Biology"
+            },
+            {
+              "class": 2,
+              "subject": "Chemistry"
+            },
+            {
+              "class": 3,
+              "subject": "Computer"
+            },
+            {
+              "class": 4,
+              "subject": "English"
+            }
+          ]
+        },
+        {
+          "day": "Fri",
+          "period": [
+            {
+              "class": 1,
+              "subject": "Biology"
+            },
+            {
+              "class": 2,
+              "subject": "Chemistry"
+            },
+            {
+              "class": 3,
+              "subject": "Computer"
+            },
+            {
+              "class": 4,
+              "subject": "English"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "classId": 5,
+      "entries": [
+        {
+          "day": "Mon",
+          "period": [
+            {
+              "class": 1,
+              "subject": "Biology"
+            },
+            {
+              "class": 2,
+              "subject": "Chemistry"
+            },
+            {
+              "class": 3,
+              "subject": "Computer"
+            },
+            {
+              "class": 4,
+              "subject": "English"
+            }
+          ]
+        },
+        {
+          "day": "Tue",
+          "period": [
+            {
+              "class": 1,
+              "subject": "Biology"
+            },
+            {
+              "class": 2,
+              "subject": "Chemistry"
+            },
+            {
+              "class": 3,
+              "subject": "Computer"
+            },
+            {
+              "class": 4,
+              "subject": "English"
+            }
+          ]
+        },
+        {
+          "day": "Wed",
+          "period": [
+            {
+              "class": 1,
+              "subject": "Biology"
+            },
+            {
+              "class": 2,
+              "subject": "Chemistry"
+            },
+            {
+              "class": 3,
+              "subject": "Computer"
+            },
+            {
+              "class": 4,
+              "subject": "English"
+            }
+          ]
+        },
+        {
+          "day": "Thurs",
+          "period": [
+            {
+              "class": 1,
+              "subject": "Biology"
+            },
+            {
+              "class": 2,
+              "subject": "Chemistry"
+            },
+            {
+              "class": 3,
+              "subject": "Computer"
+            },
+            {
+              "class": 4,
+              "subject": "English"
+            }
+          ]
+        },
+        {
+          "day": "Fri",
+          "period": [
+            {
+              "class": 1,
+              "subject": "Biology"
+            },
+            {
+              "class": 2,
+              "subject": "Chemistry"
+            },
+            {
+              "class": 3,
+              "subject": "Computer"
+            },
+            {
+              "class": 4,
+              "subject": "English"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "classId": 6,
+      "entries": [
+        {
+          "day": "Mon",
+          "period": [
+            {
+              "class": 1,
+              "subject": "Biology"
+            },
+            {
+              "class": 2,
+              "subject": "Chemistry"
+            },
+            {
+              "class": 3,
+              "subject": "Computer"
+            },
+            {
+              "class": 4,
+              "subject": "English"
+            }
+          ]
+        },
+        {
+          "day": "Tue",
+          "period": [
+            {
+              "class": 1,
+              "subject": "Biology"
+            },
+            {
+              "class": 2,
+              "subject": "Chemistry"
+            },
+            {
+              "class": 3,
+              "subject": "Computer"
+            },
+            {
+              "class": 4,
+              "subject": "English"
+            }
+          ]
+        },
+        {
+          "day": "Wed",
+          "period": [
+            {
+              "class": 1,
+              "subject": "Biology"
+            },
+            {
+              "class": 2,
+              "subject": "Chemistry"
+            },
+            {
+              "class": 3,
+              "subject": "Computer"
+            },
+            {
+              "class": 4,
+              "subject": "English"
+            }
+          ]
+        },
+        {
+          "day": "Thurs",
+          "period": [
+            {
+              "class": 1,
+              "subject": "Biology"
+            },
+            {
+              "class": 2,
+              "subject": "Chemistry"
+            },
+            {
+              "class": 3,
+              "subject": "Computer"
+            },
+            {
+              "class": 4,
+              "subject": "English"
+            }
+          ]
+        },
+        {
+          "day": "Fri",
+          "period": [
+            {
+              "class": 1,
+              "subject": "Biology"
+            },
+            {
+              "class": 2,
+              "subject": "Chemistry"
+            },
+            {
+              "class": 3,
+              "subject": "Computer"
+            },
+            {
+              "class": 4,
+              "subject": "English"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "classId": 7,
+      "entries": [
+        {
+          "day": "Mon",
+          "period": [
+            {
+              "class": 1,
+              "subject": "Biology"
+            },
+            {
+              "class": 2,
+              "subject": "Chemistry"
+            },
+            {
+              "class": 3,
+              "subject": "Computer"
+            },
+            {
+              "class": 4,
+              "subject": "English"
+            }
+          ]
+        },
+        {
+          "day": "Tue",
+          "period": [
+            {
+              "class": 1,
+              "subject": "Biology"
+            },
+            {
+              "class": 2,
+              "subject": "Chemistry"
+            },
+            {
+              "class": 3,
+              "subject": "Computer"
+            },
+            {
+              "class": 4,
+              "subject": "English"
+            }
+          ]
+        },
+        {
+          "day": "Wed",
+          "period": [
+            {
+              "class": 1,
+              "subject": "Biology"
+            },
+            {
+              "class": 2,
+              "subject": "Chemistry"
+            },
+            {
+              "class": 3,
+              "subject": "Computer"
+            },
+            {
+              "class": 4,
+              "subject": "English"
+            }
+          ]
+        },
+        {
+          "day": "Thurs",
+          "period": [
+            {
+              "class": 1,
+              "subject": "Biology"
+            },
+            {
+              "class": 2,
+              "subject": "Chemistry"
+            },
+            {
+              "class": 3,
+              "subject": "Computer"
+            },
+            {
+              "class": 4,
+              "subject": "English"
+            }
+          ]
+        },
+        {
+          "day": "Fri",
+          "period": [
+            {
+              "class": 1,
+              "subject": "Biology"
+            },
+            {
+              "class": 2,
+              "subject": "Chemistry"
+            },
+            {
+              "class": 3,
+              "subject": "Computer"
+            },
+            {
+              "class": 4,
+              "subject": "English"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "classId": 8,
+      "entries": [
+        {
+          "day": "Mon",
+          "period": [
+            {
+              "class": 1,
+              "subject": "Biology"
+            },
+            {
+              "class": 2,
+              "subject": "Chemistry"
+            },
+            {
+              "class": 3,
+              "subject": "Computer"
+            },
+            {
+              "class": 4,
+              "subject": "English"
+            }
+          ]
+        },
+        {
+          "day": "Tue",
+          "period": [
+            {
+              "class": 1,
+              "subject": "Biology"
+            },
+            {
+              "class": 2,
+              "subject": "Chemistry"
+            },
+            {
+              "class": 3,
+              "subject": "Computer"
+            },
+            {
+              "class": 4,
+              "subject": "English"
+            }
+          ]
+        },
+        {
+          "day": "Wed",
+          "period": [
+            {
+              "class": 1,
+              "subject": "Biology"
+            },
+            {
+              "class": 2,
+              "subject": "Chemistry"
+            },
+            {
+              "class": 3,
+              "subject": "Computer"
+            },
+            {
+              "class": 4,
+              "subject": "English"
+            }
+          ]
+        },
+        {
+          "day": "Thurs",
+          "period": [
+            {
+              "class": 1,
+              "subject": "Biology"
+            },
+            {
+              "class": 2,
+              "subject": "Chemistry"
+            },
+            {
+              "class": 3,
+              "subject": "Computer"
+            },
+            {
+              "class": 4,
+              "subject": "English"
+            }
+          ]
+        },
+        {
+          "day": "Fri",
+          "period": [
+            {
+              "class": 1,
+              "subject": "Biology"
+            },
+            {
+              "class": 2,
+              "subject": "Chemistry"
+            },
+            {
+              "class": 3,
+              "subject": "Computer"
+            },
+            {
+              "class": 4,
+              "subject": "English"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "classId": 9,
+      "entries": [
+        {
+          "day": "Mon",
+          "period": [
+            {
+              "class": 1,
+              "subject": "Biology"
+            },
+            {
+              "class": 2,
+              "subject": "Chemistry"
+            },
+            {
+              "class": 3,
+              "subject": "Computer"
+            },
+            {
+              "class": 4,
+              "subject": "English"
+            }
+          ]
+        },
+        {
+          "day": "Tue",
+          "period": [
+            {
+              "class": 1,
+              "subject": "Biology"
+            },
+            {
+              "class": 2,
+              "subject": "Chemistry"
+            },
+            {
+              "class": 3,
+              "subject": "Computer"
+            },
+            {
+              "class": 4,
+              "subject": "English"
+            }
+          ]
+        },
+        {
+          "day": "Wed",
+          "period": [
+            {
+              "class": 1,
+              "subject": "Biology"
+            },
+            {
+              "class": 2,
+              "subject": "Chemistry"
+            },
+            {
+              "class": 3,
+              "subject": "Computer"
+            },
+            {
+              "class": 4,
+              "subject": "English"
+            }
+          ]
+        },
+        {
+          "day": "Thurs",
+          "period": [
+            {
+              "class": 1,
+              "subject": "Biology"
+            },
+            {
+              "class": 2,
+              "subject": "Chemistry"
+            },
+            {
+              "class": 3,
+              "subject": "Computer"
+            },
+            {
+              "class": 4,
+              "subject": "English"
+            }
+          ]
+        },
+        {
+          "day": "Fri",
+          "period": [
+            {
+              "class": 1,
+              "subject": "Biology"
+            },
+            {
+              "class": 2,
+              "subject": "Chemistry"
+            },
+            {
+              "class": 3,
+              "subject": "Computer"
+            },
+            {
+              "class": 4,
+              "subject": "English"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "attendance": [
+    {
+      "id": 1,
+      "studentId": 1,
+      "date": "2025-12-01",
+      "status": "present"
+    },
+    {
+      "studentId": 4,
+      "date": "2025-12-19",
+      "status": "present",
+      "id": 3
+    },
+    {
+      "studentId": 4,
+      "date": "2025-12-20",
+      "status": "absent",
+      "id": 4
+    },
+    {
+      "studentId": 4,
+      "date": "2025-12-25",
+      "status": "present",
+      "id": 5
+    },
+    {
+      "studentId": 4,
+      "date": "2025-12-26",
+      "status": "present",
+      "id": 6
+    },
+    {
+      "studentId": 4,
+      "date": "2025-12-27",
+      "status": "present",
+      "id": 7
+    },
+    {
+      "studentId": 4,
+      "date": "2026-03-01",
+      "status": "present",
+      "id": 8
+    }
+  ],
+  "results": [
+    {
+      "id": 1,
+      "studentId": 1,
+      "exam": "Term1",
+      "marks": {
+        "Math": 85,
+        "English": 78,
+        "Chemistry": 88
+      }
+    },
+    {
+      "studentId": 2,
+      "exam": "Term1",
+      "marks": {
+        "Math": 80,
+        "English": 75,
+        "Chemistry": 95
+      },
+      "id": 2
+    },
+    {
+      "studentId": 3,
+      "exam": "Term1",
+      "marks": {
+        "Math": 80,
+        "English": 75,
+        "Chemistry": 77
+      },
+      "id": 3
+    },
+    {
+      "studentId": 4,
+      "exam": "Term1",
+      "marks": {
+        "Math": 80,
+        "English": 75
+      },
+      "id": 4
+    },
+    {
+      "studentId": 5,
+      "exam": "Term2",
+      "marks": {
+        "Math": 80,
+        "English": 75,
+        "Chemistry": 95
+      },
+      "id": 5
+    },
+    {
+      "studentId": 5,
+      "exam": "Term1",
+      "marks": {
+        "Chemistry": 56
+      },
+      "id": 6
+    }
+  ],
+  "announcements": [
+    {
+      "title": "Welcome Back",
+      "body": "School reopens on Monday, June 5th. ",
+      "date": "2025-05-01",
+      "id": 1
+    },
+    {
+      "title": "Half-Yearly Exams",
+      "body": "The half-yearly exams will be starting on 21st December. Prepare well for the exams.",
+      "date": "2025-12-01",
+      "id": 2
+    },
+    {
+      "title": "hello",
+      "body": "hhhhhhhhhhhhhhhhhhhhhhhhh",
+      "date": "2025-12-25",
+      "id": 3
+    }
+  ],
+  "homeworks": [
+    {
+      "id": 1,
+      "classId": 1,
+      "content": "Solve Maths Chapter 5 exercises",
+      "date": "2025-12-19"
+    },
+    {
+      "classId": 3,
+      "content": "hhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhh",
+      "date": "2025-12-20",
+      "id": 2
+    },
+    {
+      "classId": 3,
+      "content": "yyyyyyyyyyy",
+      "date": "2025-12-26",
+      "id": 3
+    },
+    {
+      "classId": 3,
+      "content": "hhhhhhhh",
+      "date": "2025-12-27",
+      "id": 4
+    }
+  ],
+  "users": [
+    {
+      "id": 1,
+      "username": "admin",
+      "role": "admin",
+      "password": "admin123"
+    },
+    {
+      "username": "SNEHA",
+      "password": "SNEHA@123",
+      "role": "admin",
+      "id": 2
+    },
+    {
+      "username": "amruthachaithanya",
+      "password": "123456",
+      "role": "admin",
+      "id": 3
+    },
+    {
+      "username": "amrutha",
+      "password": "amrutha@12",
+      "role": "admin",
+      "id": 4
+    },
+    {
+      "username": "admin1",
+      "password": "admin@12",
+      "role": "admin",
+      "id": 5
+    }
+  ]
+}

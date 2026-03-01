@@ -1,0 +1,67 @@
+.app-navbar {
+  background: var(--primary) !important;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+}
+
+.app-navbar .navbar-brand {
+  color: rgba(255,255,255,0.95) !important;
+  font-weight: 600;
+}
+
+.app-navbar .nav-link {
+  color: rgba(255,255,255,0.95) !important;
+  font-weight: 600;
+}
+
+.app-navbar .nav-link:hover,
+.app-navbar .nav-link:focus {
+  background: rgba(255,255,255,0.06);
+  color: white !important;
+  outline: none;
+}
+
+.app-navbar .navbar-toggler {
+  border-color: rgba(255,255,255,0.18);
+}
+.app-navbar .navbar-toggler:focus { outline: none; box-shadow: 0 0 0 3px rgba(0,109,111,0.08); }
+
+.app-navbar .btn-outline-light {
+  color: white;
+  border-color: rgba(255,255,255,0.85);
+}
+.app-navbar .btn-outline-light:hover,
+.app-navbar .btn-outline-light:focus { background: rgba(255,255,255,0.06); }
+
+.app-navbar .btn-outline-danger,
+.app-navbar .btn-outline-danger:focus {
+  color: var(--secondary);
+  border-color: var(--secondary);
+}
+.app-navbar .btn-outline-danger:hover { background: var(--secondary); color: var(--text); border-color: var(--secondary); }
+.footer { background: var(--primary); color: white; padding: 14px 20px; text-align: center; }
+#foote-brand { color: rgba(255,255,255,0.95); font-weight: 500; }
+.skip-link {
+  position: absolute;
+  left: -9999px;
+  top: auto;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+}
+.skip-link:focus {
+  left: 8px;
+  top: 8px;
+  width: auto;
+  height: auto;
+  padding: 8px 12px;
+  background: white;
+  color: var(--primary);
+  z-index: 9999;
+  border-radius: 4px;
+  text-decoration: none;
+}
+
+@media (max-width: 600px) {
+  .app-navbar .navbar-brand { font-size: 16px; }
+  .footer { padding: 12px 10px; font-size: 14px; }
+}
