@@ -113,7 +113,7 @@ const Register = () => {
           {role === "student" && (
             <>
               <Form.Control className="mb-2" name="name" placeholder="Student Name" onChange={handleChange} />
-              <Form.Control className="mb-2" name="registerNum" placeholder="Register Number" />
+              <Form.Control className="mb-2" name="registerNum" placeholder="Register Number" onChange={handleChange}/>
               <Form.Control className="mb-2" name="parent" placeholder="Parent Name" onChange={handleChange} />
 
               <Form.Select name="classId" className="mb-3" onChange={handleChange}>
